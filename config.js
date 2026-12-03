@@ -4,7 +4,7 @@
 window.NOVA_SITE = {
   // Your store page where people buy a key (your Sell.app product link).
   // Leave it empty ("") and the buy buttons show "Coming soon" instead.
-  storeUrl: "",
+  storeUrl: "https://novaoverlay.sell.app/product/nova-license",
 
   // Price shown on the "Get a key" page. Display text only.
   price: "€10",
