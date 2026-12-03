@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Support – NOVA</title>
+  <meta name="description" content="Help with signing in, device resets, display color and the FPS counter in NOVA.">
+  <link rel="icon" href="favicon.ico">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="index.html"><img src="assets/logo-256.png" alt="">NOVA</a>
+    <nav class="links">
+      <a href="index.html#features">Features</a>
+      <a href="index.html#how">How it works</a>
+      <a href="get-a-key.html">Get a key</a>
+      <a href="support.html" class="on">Support</a>
+      <a class="btn primary small" data-link="download" href="#">Download</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="hero" style="padding-bottom:24px">
+    <div class="wrap">
+      <h1>Support</h1>
+      <p class="lead">Most problems are answered below. Still stuck? Contact <a data-link="support" href="#" data-text="supportContact">support</a> and include your username and Device ID.</p>
+    </div>
+  </section>
+
+  <section style="padding-bottom:72px">
+    <div class="wrap">
+      <div class="note" style="margin-bottom:28px">Your <b>Device ID</b> is shown at the bottom of NOVA's sign-in screen and in <b>Settings → Account</b>. Click it to copy the full ID.</div>
+
+      <h2 style="margin-bottom:8px">Account and sign-in</h2>
+      <details>
+        <summary>“This account is locked to another PC”</summary>
+        <p>Accounts work on one PC. After a new PC, a Windows reinstall or a motherboard change, send support your username and new Device ID and we'll reset it. The next sign-in then binds your account to the new PC.</p>
+      </details>
+      <details>
+        <summary>“Wrong username or password”</summary>
+        <p>Usernames aren't case-sensitive, passwords are. If you forgot your password, contact support from the email you bought with and we'll set a new one.</p>
+      </details>
+      <details>
+        <summary>“Can't reach the NOVA server”</summary>
+        <ol>
+          <li>Check your internet connection.</li>
+          <li>Allow NOVA through your firewall or antivirus if it asks.</li>
+          <li>If you signed in online on this PC in the last 72 hours, NOVA still lets you in and checks again later.</li>
+        </ol>
+      </details>
+      <details>
+        <summary>NOVA logged me out while it was running</summary>
+        <p>NOVA checks your account with the server about once an hour. You're signed out if the account was banned, the key was refunded, or the account was moved to another PC. The message on the sign-in screen says which.</p>
+      </details>
+
+      <h2 style="margin:36px 0 8px">Display and overlays</h2>
+      <details>
+        <summary>“Color effect blocked”</summary>
+        <p>Another app is using the Windows screen color effect (vibrance tools, color filters, the Magnifier). Close it, then turn <b>Color processing</b> off and on in NOVA.</p>
+      </details>
+      <details>
+        <summary>Color or crosshair doesn't show in a game</summary>
+        <p>Switch the game to <b>borderless</b> or <b>windowed fullscreen</b>. Old exclusive-fullscreen modes skip the Windows compositor.</p>
+      </details>
+      <details>
+        <summary>The FPS counter shows “--”</summary>
+        <p>Windows only lets administrators read frame events. Click <b>Restart as administrator</b> on the Dashboard. Some Vulkan and OpenGL games only report FPS when the driver presents through DXGI.</p>
+      </details>
+      <details>
+        <summary>My screen looks wrong and I want it back to normal</summary>
+        <p>Press <b>Ctrl+Alt+X</b>. Everything resets instantly. Closing NOVA also restores your screen exactly as it was.</p>
+      </details>
+
+      <h2 style="margin:36px 0 8px">Install and uninstall</h2>
+      <details>
+        <summary>“Windows protected your PC” when opening NOVA</summary>
+        <p>Windows shows this for new apps it hasn't seen often. Click <b>More info</b> → <b>Run anyway</b>.</p>
+      </details>
+      <details>
+        <summary>How do I uninstall NOVA?</summary>
+        <ol>
+          <li>Exit NOVA from the tray icon (right-click → Exit).</li>
+          <li>Delete <code>NOVA.exe</code>.</li>
+          <li>Optional: delete the settings folder <code>%APPDATA%\NOVA</code>.</li>
+        </ol>
+      </details>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© <span id="year">2026</span> NOVA</span>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="get-a-key.html">Get a key</a>
+      <a data-link="support" href="#">Contact</a>
+    </nav>
+  </div>
+</footer>
+<script src="config.js"></script>
+<script src="site.js"></script>
+</body>
+</html>

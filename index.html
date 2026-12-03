@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>NOVA – Display color, crosshair and FPS overlay for Windows</title>
+  <meta name="description" content="NOVA is a Windows app for gamers: system-wide color and saturation control, a click-through crosshair, a live FPS and hardware overlay, and automatic per-game profiles.">
+  <meta property="og:title" content="NOVA for Windows">
+  <meta property="og:description" content="System-wide color control, crosshair, FPS overlay and per-game profiles.">
+  <meta property="og:image" content="assets/img/dashboard.png">
+  <link rel="icon" href="favicon.ico">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="index.html"><img src="assets/logo-256.png" alt="">NOVA</a>
+    <nav class="links">
+      <a href="#features">Features</a>
+      <a href="#how">How it works</a>
+      <a href="get-a-key.html">Get a key</a>
+      <a href="support.html">Support</a>
+      <a class="btn primary small" data-link="download" href="#">Download</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="wrap">
+      <h1 style="max-width:720px">Better color, a clean crosshair and real FPS numbers.</h1>
+      <p class="lead">NOVA changes the color of every monitor at the system level, draws a click-through crosshair, shows a live FPS and hardware overlay, and switches settings automatically when a game starts.</p>
+      <div class="actions">
+        <a class="btn primary" data-link="download" href="#">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3.5V15M7.5 10.5 12 15l4.5-4.5M4 17v3h16v-3"/></svg>
+          Download for Windows
+        </a>
+        <a class="btn" href="get-a-key.html">Get a license key</a>
+      </div>
+      <p class="meta">Windows 10 and 11, 64-bit · Single file, no installer · Version <span data-text="version">1.0.0</span></p>
+    </div>
+  </section>
+
+  <section class="shots">
+    <div class="wrap">
+      <div class="shots-tabs" role="tablist">
+        <button class="on" data-shot="dashboard" role="tab" aria-selected="true">Dashboard</button>
+        <button data-shot="display" role="tab" aria-selected="false">Color</button>
+        <button data-shot="crosshair" role="tab" aria-selected="false">Crosshair</button>
+        <button data-shot="monitor" role="tab" aria-selected="false">Monitor</button>
+        <button data-shot="performance" role="tab" aria-selected="false">Performance</button>
+      </div>
+      <div class="frame"><img id="shot" src="assets/img/dashboard.png" alt="Dashboard page of NOVA" width="1980" height="1260"></div>
+    </div>
+  </section>
+
+  <section class="block" id="features">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>What it does</h2>
+        <p>Everything NOVA shows or changes goes through real Windows APIs. When Windows sets a limit, NOVA tells you instead of pretending.</p>
+      </div>
+      <div class="grid three">
+        <div class="card">
+          <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3s-6.5 7-6.5 11.5a6.5 6.5 0 0 0 13 0C18.5 10 12 3 12 3z"/></svg></div>
+          <h3>Color engine</h3>
+          <p>Saturation and vibrance up to 300%, brightness, contrast, gamma, color temperature and RGB gain on every monitor, games included.</p>
+          <p class="how">Applied by the Windows compositor. Live before/after preview.</p>
+        </div>
+        <div class="card">
+          <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="8"/><path d="M12 2v5.5M12 16.5V22M2 12h5.5M16.5 12H22"/></svg></div>
+          <h3>Crosshair</h3>
+          <p>Eight shapes with size, gap, thickness, outline, color and offset. Drawn pixel-exact on top of any game.</p>
+          <p class="how">A click-through overlay window. Nothing is injected into the game.</p>
+        </div>
+        <div class="card">
+          <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 12h4L9 5.5l5 13 2.5-6.5h5"/></svg></div>
+          <h3>FPS and sensors</h3>
+          <p>FPS, frame time and 1% lows, plus CPU and GPU usage, clocks, temperatures, power, RAM and VRAM.</p>
+          <p class="how">FPS comes from Windows frame events (needs administrator).</p>
+        </div>
+        <div class="card">
+          <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M12 3l9 4.8-9 4.8-9-4.8zM3 12.2 12 17l9-4.8M3 16.4l9 4.8 9-4.8"/></svg></div>
+          <h3>In-game overlay</h3>
+          <p>Pick the numbers you want, choose a corner, size and opacity. Can be hidden from screenshots and streams.</p>
+        </div>
+        <div class="card">
+          <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7.5 7.5h9a4.5 4.5 0 0 1 4.5 4.5v2.5a3 3 0 0 1-5.2 2l-1-1H9.2l-1 1A3 3 0 0 1 3 14.5V12a4.5 4.5 0 0 1 4.5-4.5zM7.5 10.2v3.6M5.7 12h3.6"/></svg></div>
+          <h3>Game profiles</h3>
+          <p>Each game gets its own color, crosshair, overlay and mode. NOVA switches when the game starts and restores your desktop when it closes.</p>
+        </div>
+        <div class="card">
+          <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4.2 17.5a8.6 8.6 0 1 1 15.6 0M12 15.5l3.8-6.3"/></svg></div>
+          <h3>Light on your PC</h3>
+          <p>Performance modes control how much NOVA itself uses. Potato mode also puts games on your fast GPU on laptops with two GPUs.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="how">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>How it works</h2>
+        <p>One license key, one account, one PC.</p>
+      </div>
+      <div class="steps">
+        <div class="step"><h3>Buy a key</h3><p>You get a license key by email right after paying.</p></div>
+        <div class="step"><h3>Create your account</h3><p>Open NOVA, choose <b>Create account</b>, pick a username and password and paste the key.</p></div>
+        <div class="step"><h3>Sign in and play</h3><p>From then on you only need your username and password. Your account stays on your PC.</p></div>
+      </div>
+      <div class="actions" style="margin-top:28px; display:flex; gap:10px; flex-wrap:wrap">
+        <a class="btn primary" href="get-a-key.html">Get a license key</a>
+        <a class="btn" data-link="download" href="#">Download NOVA</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="block">
+    <div class="wrap">
+      <div class="section-head"><h2>Good to know</h2></div>
+      <table class="specs">
+        <tr><td>System</td><td>Windows 10 or 11, 64-bit. No .NET or other installs needed.</td></tr>
+        <tr><td>Internet</td><td>Needed to sign in. If the server can't be reached, you can still sign in on your PC for 72 hours after your last online sign-in.</td></tr>
+        <tr><td>Fullscreen</td><td>Use borderless or windowed fullscreen. Old exclusive-fullscreen games skip the Windows compositor, so color and overlays don't show there.</td></tr>
+        <tr><td>Other color tools</td><td>Only one app at a time can own the Windows screen color effect. Close other vibrance or color filter tools first; NOVA tells you if one is in the way.</td></tr>
+        <tr><td>FPS counter</td><td>Windows only allows administrators to read frame events. NOVA has a one-click <b>Restart as administrator</b> button.</td></tr>
+        <tr><td>Safe to undo</td><td>Closing NOVA puts your screen back exactly as it was. <b>Ctrl+Alt+X</b> resets everything instantly.</td></tr>
+        <tr><td>Games</td><td>NOVA doesn't inject into games, read their memory or change their files. The crosshair and overlay are separate windows on top. Some competitive games have their own rules about crosshair overlays, so check yours.</td></tr>
+      </table>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© <span id="year">2026</span> NOVA</span>
+    <nav>
+      <a href="get-a-key.html">Get a key</a>
+      <a href="support.html">Support</a>
+      <a data-link="support" href="#">Contact</a>
+    </nav>
+  </div>
+</footer>
+<script src="config.js"></script>
+<script src="site.js"></script>
+</body>
+</html>
