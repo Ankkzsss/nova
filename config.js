@@ -2,11 +2,12 @@
 //  NOVA website settings. This is the only file you need to edit.
 // ============================================================
 window.NOVA_SITE = {
-  // Your store page where people buy a key (Gumroad, Lemon Squeezy, Payhip, ...).
-  storeUrl: "https://example.com/buy-nova",
+  // Your store page where people buy a key (your Sell.app product link).
+  // Leave it empty ("") and the buy buttons show "Coming soon" instead.
+  storeUrl: "",
 
   // Price shown on the "Get a key" page. Display text only.
-  price: "€9.99",
+  price: "€10",
   priceNote: "One-time purchase · lifetime updates",
 
   // Download link for NOVA.exe. With a GitHub release named anything and a file called NOVA.exe,
@@ -14,7 +15,8 @@ window.NOVA_SITE = {
   downloadUrl: "https://github.com/Ankkzsss/nova/releases/latest/download/NOVA.exe",
 
   // Where customers reach you (email address or Discord invite link).
-  supportContact: "support@example.com",
+  // Leave it empty ("") until you have one: contact links then say so instead of pointing nowhere.
+  supportContact: "",
 
   version: "1.0.0",
 };
