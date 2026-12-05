@@ -4,6 +4,8 @@ Static site for GitHub Pages: `index.html` (home), `get-a-key.html` (buy page), 
 
 **Only edit `config.js`**: store link, price, download link, support contact.
 
+After changing `config.js` or `site.js`, also change the `?v=...` after `config.js` and `site.js` at the bottom of `index.html`, `get-a-key.html` and `support.html` (any new value, e.g. today's date). Otherwise visitors' browsers can keep showing the old version for a while.
+
 ## Put it online for free (GitHub Pages, no tools needed)
 
 1. Sign in at github.com and create a **new public repository** (e.g. `nova`).

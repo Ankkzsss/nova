@@ -14,6 +14,12 @@ window.NOVA_SITE = {
   // this pattern always points at the newest one. Replace YOUR-NAME and YOUR-REPO.
   downloadUrl: "https://github.com/Ankkzsss/nova/releases/latest/download/NOVA.exe",
 
+  // NOVA Tweaks (the second app, same account). Leave tweaksStoreUrl empty ("") until its store
+  // product exists: its buy buttons then show "Coming soon".
+  tweaksStoreUrl: "",
+  tweaksPrice: "",
+  tweaksDownloadUrl: "https://github.com/Ankkzsss/nova/releases/latest/download/NovaTweaks.exe",
+
   // Where customers reach you (email address or Discord invite link).
   // Leave it empty ("") until you have one: contact links then say so instead of pointing nowhere.
   supportContact: "",
