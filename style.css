@@ -44,7 +44,7 @@ header.top .wrap { display: flex; align-items: center; height: 60px; gap: 28px; 
 .brand { display: flex; align-items: center; gap: 10px; text-decoration: none; font-weight: 600; font-size: 16px; }
 .brand img { width: 26px; height: 26px; border-radius: 6px; }
 nav.links { display: flex; gap: 22px; margin-left: auto; align-items: center; }
-nav.links a { text-decoration: none; color: var(--dim); font-size: 14px; }
+nav.links a { text-decoration: none; color: var(--dim); font-size: 14px; white-space: nowrap; }
 nav.links a:hover, nav.links a.on { color: var(--text); }
 
 /* ---------- buttons ---------- */
@@ -150,7 +150,11 @@ footer a:hover { color: var(--text); }
 /* ---------- small screens ---------- */
 @media (max-width: 860px) {
   .grid.three, .grid.two, .steps, .split { grid-template-columns: 1fr; }
-  nav.links a:not(.btn) { display: none; }
+  /* phones: keep the two products (NOVA / NOVA Tweaks) and Download, hide the rest */
+  header.top .wrap { gap: 14px; }
+  nav.links { gap: 14px; }
+  nav.links a:not(.btn):not(.product) { display: none; }
+  .brand { font-size: 0; gap: 0; } /* logo only, the text needs the room */
   .hero { padding-top: 48px; }
   table.specs td:first-child { width: 130px; }
 }
