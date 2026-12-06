@@ -4,11 +4,11 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>NOVA Tweaks – Windows tweaks for gaming, with full undo</title>
-  <meta name="description" content="NOVA Tweaks tunes Windows for games: power, GPU scheduling, mouse, network, privacy, services and cleanup. Every change is backed up and can be undone in one click.">
+  <meta name="description" content="NOVA Tweaks tunes Windows for games: power, GPU scheduling, mouse, network, privacy, services, cleanup and an automatic Game Boost. Every change is backed up and can be undone in one click.">
   <meta property="og:title" content="NOVA Tweaks for Windows">
   <meta property="og:description" content="Windows tweaks for gaming with presets, restore points and one-click undo.">
   <link rel="icon" href="favicon.ico">
-  <link rel="stylesheet" href="style.css?v=20261205">
+  <link rel="stylesheet" href="style.css?v=20261206">
 </head>
 <body>
 <header class="top">
@@ -29,7 +29,7 @@
     <div class="wrap">
       <div class="product-tag"><img src="assets/tweaks-256.png" alt="">NOVA Tweaks</div>
       <h1 style="max-width:760px">Tune Windows for games. Undo anything in one click.</h1>
-      <p class="lead">NOVA Tweaks applies the Windows settings that actually matter for gaming: power, GPU scheduling, mouse, network, privacy and background services. Every change is backed up first, so turning it off puts back exactly what was there.</p>
+      <p class="lead">NOVA Tweaks applies the Windows settings that actually matter for gaming: power, GPU scheduling, mouse, network, privacy and background services. Game Boost gives each game the whole PC while you play. Every change is backed up first, so turning it off puts back exactly what was there.</p>
       <div class="actions">
         <a class="btn primary" data-link="tweaks-download" href="#">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3.5V15M7.5 10.5 12 15l4.5-4.5M4 17v3h16v-3"/></svg>
@@ -77,6 +77,30 @@
           <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h16M9 7V4.5h6V7M6.5 7l1 13h9l1-13"/></svg></div>
           <h3>Cleanup</h3>
           <p>Temp files, DirectX and NVIDIA/AMD shader caches, old Windows Update downloads and error reports. Shows the size first and never touches files in use.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="game-boost">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>Game Boost</h2>
+        <p>Start a game and NOVA Tweaks gives it the whole PC. When the game closes, everything goes back to how it was. No buttons to press.</p>
+      </div>
+      <div class="frame"><img src="assets/img/tweaks-gameboost.png" alt="The Game Boost page in NOVA Tweaks during a boost" width="1240" height="820" style="display:block; width:100%; height:auto" loading="lazy"></div>
+      <div class="grid three" style="margin-top:16px">
+        <div class="card">
+          <h3>What a boost does</h3>
+          <p>High priority for the game with no power throttling, the max performance power plan, lower priority for browsers, launchers and cloud sync, search indexing and SysMain paused, and memory freed up. Each part has its own switch.</p>
+        </div>
+        <div class="card">
+          <h3>Finds your games</h3>
+          <p>Steam, Epic, Riot and Xbox app games show up by themselves. Add any other game by picking its .exe. Play from the list, or choose which games boost automatically.</p>
+        </div>
+        <div class="card">
+          <h3>Always puts it back</h3>
+          <p>Discord and OBS are never slowed down, and Windows Update and Defender are never touched. If the PC crashes mid-game, the next start of NOVA Tweaks undoes the boost.</p>
         </div>
       </div>
     </div>
@@ -139,7 +163,7 @@
     </nav>
   </div>
 </footer>
-<script src="config.js?v=20261205"></script>
-<script src="site.js?v=20261205"></script>
+<script src="config.js?v=20261206"></script>
+<script src="site.js?v=20261206"></script>
 </body>
 </html>
